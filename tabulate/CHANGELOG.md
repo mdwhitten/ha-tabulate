@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.6.0
+
+
+### Added
+- **Scan launch link.** Opening `<tabulate>/scan` (also under Home Assistant ingress, e.g. `/hassio/ingress/<addon>/scan`) shows the dashboard with the upload window already open — handy as a phone home-screen shortcut. Browsers only open the camera from a tap, so tap "Take a photo" once it loads.
+
+### Changed
+- **Crop right after each scan.** The crop step now opens as soon as a photo is taken or added, instead of after you press Process. Each receipt is sent and starts processing the moment its crop is confirmed, so the flow is scan → crop → scan the next → … → Process. Removing a receipt that was already sent from the list deletes it. Cancelling a crop drops the photos not cropped yet and keeps the rest.
+
+- Upgraded upstream Tabulate from v2.4.0 to v2.5.0
+
+
 ## 2.5.0
 
 
