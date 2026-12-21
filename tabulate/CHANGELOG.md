@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.6.1
+
+
+### Fixed
+- **The scan link now works from the Home Assistant app.** Home Assistant always loads an add-on panel at its own address, so `/<addon>/scan` never reached Tabulate and opened the dashboard. Tabulate now asks the Home Assistant panel for its route and opens the upload window when it ends in `/scan`, also when Tabulate is already open. In the Home Assistant app use `homeassistant://navigate/<addon>/scan?isComingFromAppIntent=true` (for example in a Siri shortcut) to switch to Tabulate without reloading the app.
+
+### Changed
+- Upgraded upstream Tabulate from v2.5.0 to v2.5.1
+
+
 ## 2.6.0
 
 
